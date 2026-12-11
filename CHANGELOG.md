@@ -1,5 +1,11 @@
 ### CsuChhs.DataTools
 
+### 2.0.1
+- PDB Support
+
+### 2.0.0
+- .net 11
+
 ### 1.0.4
 - Added Temporal query support
 
